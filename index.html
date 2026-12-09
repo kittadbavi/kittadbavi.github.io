@@ -276,9 +276,9 @@
         <audio crossorigin="anonymous" id="mySound-t1" src="https://kittadbavi.github.io/asset_kit/audios/defalTAD.mp3" preload="auto"></audio>
         <audio crossorigin="anonymous" id="mySound-t2" src="https://kittadbavi.github.io/asset_kit/audios/telaTSD.mp3" preload="auto"></audio>
 
-        <a-asset-item id="modelo-t0-gltf" src="https://generacionessabiascopy.github.io/3d/audioT0/3DaudioT0.gltf"></a-asset-item>
-        <a-asset-item id="modelo-t1-gltf" src="https://generacionessabiascopy.github.io/3d/videoT1/3DvideoT1.gltf"></a-asset-item>
-        <a-asset-item id="modelo-t2-gltf" src="https://generacionessabiascopy.github.io/3d/carruselT2/3DcarruselT2.gltf"></a-asset-item>
+        <a-asset-item id="modelo-t0-glb" src="https://kittadbavi.github.io/asset_kit/modelo_sin_normal.glb"></a-asset-item>
+        <a-asset-item id="modelo-t1-glb" src="https://kittadbavi.github.io/asset_kit/modelo_sin_normal.glb"></a-asset-item>
+        <a-asset-item id="modelo-t2-glb" src="https://kittadbavi.github.io/asset_kit/modelo_sin_normal.glb"></a-asset-item>
       </a-assets>
 
       <a-camera
@@ -289,50 +289,50 @@
       ></a-camera>
 
       <a-entity id="mytarget0" mindar-image-target="targetIndex: 0">
-        <a-gltf-model
+        <a-glb-model
           id="modelo-t0"
           class="clickable"
-          src="#modelo-t0-gltf"
+          src="#modelo-t0-glb"
           position="-0.05 -0.40 0"
           scale="0.02 0.02 0.02"
           visible="true"
           material="shader: flat; color: #FAFAF8"
           animation__rot="property: rotation; to: 0 360 0; dur: 6000; loop: true; easing: linear"
           animation__bob="property: position; from: -0.05 -0.40 0; to: -0.10 -0.50 0; dur: 2000; loop: true; dir: alternate; easing: easeInOutSine"
-        ></a-gltf-model>
+        ></a-glb-model>
 
         <a-sphere id="esfera-t0" class="clickable" radius="0.5" color="green" opacity="0.0" position="0 0.2 0.1"></a-sphere>
       </a-entity>
 
       <a-entity id="mytarget1" mindar-image-target="targetIndex: 1">
 
-        <a-gltf-model
+        <a-glb-model
           id="modelo-t1"
           class="clickable"
-          src="#modelo-t1-gltf"
+          src="#modelo-t1-glb"
           position="0.25 1 0"
           scale="0.02 0.02 0.02"
           visible="true"
           animation__rot="property: rotation; to: 0 280 0; dur: 6000; loop: true; easing: linear"
           animation__bob="property: position; from: 0.25 1 0; to: 0.20 0.75 0; dur: 2000; loop: true; dir: alternate; easing: easeInOutSine"
           animation-mixer="clip: *; loop: repeat"
-        ></a-gltf-model>
+        ></a-glb-model>
 
         <a-sphere id="esfera-t1" class="clickable" radius="0.5" color="green" opacity="0.0" position="0 0.2 0.1"></a-sphere>
       </a-entity>
 
       <a-entity id="mytarget2" mindar-image-target="targetIndex: 2">
-        <a-gltf-model
+        <a-glb-model
           id="avatar-t2"
           class="clickable"
-          src="#modelo-t2-gltf"
+          src="#modelo-t2-glb"
           position="-0.15 2.20 0"
           scale="0.02 0.02 0.02"
           visible="true"
           animation__rot="property: rotation; to: 0 180 0; dur: 6000; loop: true; easing: linear"
           animation__bob="property: position; from: -0.15 2.20 0; to: -0.15 2.25 0; dur: 2000; loop: true; dir: alternate; easing: easeInOutSine"
           animation-mixer="clip: *; loop: repeat"
-        ></a-gltf-model>
+        ></a-glb-model>
 
         <a-sphere id="esfera-t2" class="clickable" radius="0.5" color="green" opacity="0.0" position="0 0.2 0.1"></a-sphere>
       </a-entity>
